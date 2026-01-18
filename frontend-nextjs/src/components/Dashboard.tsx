@@ -58,9 +58,10 @@ export const Dashboard: React.FC = () => {
             setRecipient('');
             setAmount('');
             fetchBalance();
-        } catch (err: any) {
-            console.error(err);
-            alert(`Error: ${err.message}`);
+        } catch (err) {
+            const error = err as Error;
+            console.error(error);
+            alert(`Error: ${error.message}`);
         } finally {
             setIsSending(false);
         }

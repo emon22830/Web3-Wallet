@@ -65,8 +65,9 @@ export const WalletProvider: React.FC<{ children: React.ReactNode }> = ({ childr
                 throw new Error('Invalid mnemonic phrase');
             }
             createWallet(importedMnemonic);
-        } catch (err: any) {
-            setError(err.message);
+        } catch (err) {
+            const error = err as Error;
+            setError(error.message);
         }
     };
 

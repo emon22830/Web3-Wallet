@@ -71,7 +71,7 @@ export const Onboarding: React.FC = () => {
                     <p className="text-amber-500 text-xs">If you lose these words, you will lose access to your funds forever.</p>
                 </div>
 
-                <button onClick={confirmCreate} className="btn-primary w-full"> I've written it down </button>
+                <button onClick={confirmCreate} className="btn-primary w-full"> I&apos;ve written it down </button>
                 <button onClick={() => setStep('welcome')} className="text-slate-400 text-sm w-full">Back</button>
             </div>
         );
